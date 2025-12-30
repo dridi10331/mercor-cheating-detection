@@ -48,14 +48,17 @@ Best single model: **LightGBM** with 0.845 AUC
 ## Project structure
 
 ```
-├── train.py          # Main training script
+├── train.py               # Main training script
+├── requirements.txt       # Python dependencies
+├── feature_metadata.json  # Feature descriptions
 ├── src/
-│   ├── config.py     # Paths and parameters
-│   ├── evaluation.py # Custom cost metric
-│   ├── features.py   # Feature engineering
-│   └── models.py     # Model utilities
-├── outputs/          # Submission files (gitignored)
-└── *.csv             # Data files (gitignored)
+│   ├── config.py          # Paths and parameters
+│   ├── evaluation.py      # Custom cost metric
+│   ├── features.py        # Feature engineering
+│   ├── graph_propagation.py # Graph features
+│   └── models.py          # Model utilities
+├── outputs/               # Submission files (gitignored)
+└── *.csv                  # Data files (gitignored)
 ```
 
 ## How to run
